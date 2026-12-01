@@ -1,0 +1,7 @@
+# ImmortalWrt snapshot 镜像（与 25.12-nss 派生自 ImmortalWrt 一致）
+https://mirrors.vsean.net/immortalwrt/snapshots/targets/qualcommax/ipq60xx/packages/packages.adb
+https://mirrors.vsean.net/immortalwrt/snapshots/packages/aarch64_cortex-a53/base/packages.adb
+https://mirrors.vsean.net/immortalwrt/snapshots/packages/aarch64_cortex-a53/luci/packages.adb
+https://mirrors.vsean.net/immortalwrt/snapshots/packages/aarch64_cortex-a53/packages/packages.adb
+https://mirrors.vsean.net/immortalwrt/snapshots/packages/aarch64_cortex-a53/routing/packages.adb
+https://mirrors.vsean.net/immortalwrt/snapshots/packages/aarch64_cortex-a53/telephony/packages.adb

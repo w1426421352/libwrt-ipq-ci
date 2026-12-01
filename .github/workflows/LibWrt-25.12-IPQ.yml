@@ -108,6 +108,14 @@ jobs:
           ./scripts/feeds update -a
           ./scripts/feeds install -a
 
+      - name: Apply files overlay
+        run: |
+          if [ -d "$GITHUB_WORKSPACE/files" ]; then
+            mkdir -p "$OPENWRT_PATH/files"
+            cp -a "$GITHUB_WORKSPACE/files/." "$OPENWRT_PATH/files/"
+            echo "Applied files overlay:"; find "$OPENWRT_PATH/files" -type f | head -20
+          fi
+
       - name: Generate configuration
         run: |
           cd "$OPENWRT_PATH"
